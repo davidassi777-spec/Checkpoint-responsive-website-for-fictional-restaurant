@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saveurs d'Ébène — Restaurant Ivoirien</title>
+
+  <!-- Bootstrap CSS (local) -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <!-- Bootstrap Icons (local) -->
+  <link rel="stylesheet" href="bootstrap-5.3.8-dist/icons/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#">Saveurs <span>d'Ébène</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#specialites">Spécialités</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">À Propos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-divider"></div>
+      <h1>Saveurs <em>d'Ébène</em></h1>
+      <p>Une expérience culinaire ivoirienne authentique au cœur d'Abidjan — où tradition, saveurs et hospitalité se rencontrent à chaque plat.</p>
+      <a href="#menu" class="btn btn-or me-2">Découvrir le Menu</a>
+      <a href="#contact" class="btn btn-or-outline">Réserver</a>
+    </div>
+  </section>
+
+  <!-- ══════════ MENU ══════════ -->
+  <section id="menu">
+    <div class="container">
+      <h2 class="section-title reveal">Notre Carte</h2>
+      <div class="section-line reveal"></div>
+      <p class="section-subtitle reveal">Des plats préparés avec amour, fidèles aux recettes de nos grands-mères</p>
+
+      <div class="row g-4">
+        <!-- Item 1 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="card menu-card h-100">
+            <div class="img-wrapper">
+              <img src="images/Attieke poissons.png" class="card-img-top" alt="Attiéké Poisson Braisé">
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Attiéké Poisson Braisé</h5>
+              <p class="card-text">Semoule de manioc accompagnée de poisson braisé aux épices, oignons grillés et piment frais. Le classique incontournable.</p>
+            </div>
+          </div>
+        </div>
+      
+        
+        </div>
+        <!-- Item 2 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="card menu-card h-100">
+            <div class="img-wrapper">
+              <img src="images/Alloco.png" class="card-img-top" alt="Alloco"> 
+            
+            
+              <span class="price-badge">2 000 F</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Alloco</h5>
+              <p class="card-text">Bananes plantain frites dorées.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="col-lg-4 col-md-6 reveal">
+          <div class="card menu-card h-100">
+            <div class="img-wrapper">
+              <img src="images/Garba.png" class="card-img-top" alt="Garba">
+              <span class="price-badge">1 500 F</span>
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Garba</h5>
+              <p class="card-text">Attiéké de gros grains agrémenté de thon frit croustillant, tomates, piment et huile — le street-food star d'Abidjan.</p>
+            </div>
+          </div>
+        </div>
+        
+  </section>
+
+  <!-- ══════════ SPÉCIALITÉS (ACCORDION) ══════════ -->
+  <section id="specialites">
+    <div class="container">
+      <h2 class="section-title reveal">Nos Formules & Spécialités</h2>
+      <div class="section-line reveal"></div>
+      <p class="section-subtitle reveal">Des expériences culinaires uniques pour chaque occasion</p>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="accordionSpecialites">
+            <!-- Formule 1 -->
+            <div class="accordion-item reveal">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#formule1">
+                  <i class="bi bi-star-fill me-3" style="color:var(--or);font-size:0.9rem"></i> Formule Midi — « Pause Terroir »
+                </button>
+              </h2>
+              <div id="formule1" class="accordion-collapse collapse show" data-bs-parent="#accordionSpecialites">
+                <div class="accordion-body">
+                  Entrée + Plat + Boisson pour seulement <strong>5 000 F CFA</strong>. Du lundi au vendredi, de 11h30 à 14h. Choisissez parmi notre sélection de plats du jour, préparés chaque matin avec des ingrédients frais du marché.
+                  <br><br>
+                  <a href="#contact" class="btn-link-or">Réserver une table →</a>
+                </div>
+              </div>
+            </div>
+            <!-- Formule 2 -->
+            <div class="accordion-item reveal">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#formule2">
+                  <i class="bi bi-moon-stars-fill me-3" style="color:var(--or);font-size:0.9rem"></i> Soirée « Braise & Groove »
+                </button>
+              </h2>
+              <div id="formule2" class="accordion-collapse collapse" data-bs-parent="#accordionSpecialites">
+                <div class="accordion-body">
+                  Chaque vendredi et samedi soir, vivez l'ambiance ivoirienne : poissons et poulets braisés servis en plein air avec musique live (coupé-décalé, zouglou, afrobeat). Ambiance maquis garantie à partir de 19h. Menu braise à volonté : <strong>8 000 F CFA</strong>.
+                  <br><br>
+                  <a href="#contact" class="btn-link-or">Voir les détails →</a>
+                </div>
+              </div>
+            </div>
+            <!-- Formule 3 -->
+            <div class="accordion-item reveal">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#formule3">
+                  <i class="bi bi-people-fill me-3" style="color:var(--or);font-size:0.9rem"></i> Banquet « Fête au Village »
+                </button>
+              </h2>
+              <div id="formule3" class="accordion-collapse collapse" data-bs-parent="#accordionSpecialites">
+                <div class="accordion-body">
+                  Célébrez vos événements (mariage, baptême, anniversaire) avec un buffet géant de cuisine ivoirienne. Foutou, sauce graine, kédjénou, attiéké garni — tout y est. À partir de <strong>250 000 F CFA</strong> pour 50 personnes, décoration comprise.
+                  <br><br>
+                  <a href="#contact" class="btn-link-or">Demander un devis →</a>
+                </div>
+              </div>
+            </div>
+            <!-- Formule 4 -->
+            <div class="accordion-item reveal">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#formule4">
+                  <i class="bi bi-truck me-3" style="color:var(--or);font-size:0.9rem"></i> Livraison « Goût de Chez Nous »
+                </button>
+              </h2>
+              <div id="formule4" class="accordion-collapse collapse" data-bs-parent="#accordionSpecialites">
+                <div class="accordion-body">
+                  Recevez vos plats favoris directement à domicile ou au bureau. Livraison gratuite dans un rayon de 5 km (Cocody, Plateau, Marcory). Commandez via WhatsApp ou par téléphone avant 10h pour le déjeuner.
+                  <br><br>
+                  <a href="#contact" class="btn-link-or">Commander maintenant →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ À PROPOS ══════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <div class="about-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Intérieur du restaurant">
+          </div>
+        </div>
+        <div class="col-lg-6 reveal">
+          <div class="about-text">
+            <h2>Notre Histoire</h2>
+            <div class="about-accent">Un héritage culinaire transmis de génération en génération</div>
+            <p>
+              Fondé en 2018 au cœur de Cocody, <strong>Saveurs d'Ébène</strong> est né d'une passion simple : offrir aux Abidjanais et aux visiteurs une cuisine ivoirienne authentique, préparée avec des ingrédients locaux de première qualité.
+            </p>
+            <p>
+              Notre cheffe, Awa Konaté, puise dans les recettes familiales héritées de sa grand-mère à Bouaké pour créer des plats qui racontent l'histoire de la Côte d'Ivoire. Chaque assiette est un voyage à travers les saveurs du terroir — du Kédjénou mijoté lentement à l'Attiéké préparé artisanalement.
+            </p>
+            <p>
+              Dans un cadre chaleureux mêlant décoration traditionnelle et confort moderne, nous vous accueillons comme à la maison. Parce qu'en Côte d'Ivoire, manger ensemble, c'est vivre ensemble.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <h3>7+</h3>
+                <span>Années d'expérience</span>
+              </div>
+              <div class="stat">
+                <h3>35</h3>
+                <span>Plats au menu</span>
+              </div>
+              <div class="stat">
+                <h3>12k</h3>
+                <span>Clients satisfaits</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Contactez-Nous</h2>
+      <div class="section-line reveal"></div>
+      <p class="section-subtitle reveal">Réservation, événement privé ou simple question — nous sommes à votre écoute</p>
+
+      <div class="row g-0 justify-content-center reveal">
+        <div class="col-lg-6">
+          <div class="contact-form-card h-100">
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="nom">Nom complet</label>
+                  <input type="text" class="form-control" id="nom" placeholder="Votre nom">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="email">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="votre@email.com">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="tel">Téléphone</label>
+                  <input type="tel" class="form-control" id="tel" placeholder="+225 07 00 00 00">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="objet">Objet</label>
+                  <select class="form-select" id="objet">
+                    <option selected disabled>Choisir...</option>
+                    <option>Réservation</option>
+                    <option>Événement privé</option>
+                    <option>Commande livraison</option>
+                    <option>Autre</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="message">Message</label>
+                  <textarea class="form-control" id="message" rows="5" placeholder="Votre message..."></textarea>
+                </div>
+                <div class="col-12 mt-3">
+                  <button type="submit" class="btn btn-or w-100">Envoyer le Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <div class="contact-info-side h-100">
+            <h3>Infos Pratiques</h3>
+            <div class="info-item">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span>Rue des Jardins, Cocody Angré<br>Abidjan, Côte d'Ivoire</span>
+            </div>
+            <div class="info-item">
+              <i class="bi bi-telephone-fill"></i>
+              <span>+225 07 89 12 34 56<br>+225 05 67 89 01 23</span>
+            </div>
+            <div class="info-item">
+              <i class="bi bi-clock-fill"></i>
+              <span>Lun – Ven : 11h00 – 23h00<br>Sam – Dim : 10h00 – 00h00</span>
+            </div>
+            <div class="info-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>contact@saveurs-ebene.ci</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">Saveurs d'Ébène</div>
+          <p>Restaurant ivoirien authentique au cœur d'Abidjan. Savourez la tradition, vivez l'hospitalité africaine.</p>
+          <div class="social-icons mt-3">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+            <a href="#"><i class="bi bi-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-6">
+          <h6>Navigation</h6>
+          <ul>
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specialites">Spécialités</a></li>
+            <li><a href="#about">À Propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h6>Horaires</h6>
+          <ul>
+            <li><a href="#">Lun – Ven : 11h – 23h</a></li>
+            <li><a href="#">Sam – Dim : 10h – 00h</a></li>
+            <li><a href="#">Jours fériés : 12h – 22h</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <h6>Contact</h6>
+          <ul>
+            <li><a href="#">+225 07 89 12 34 56</a></li>
+            <li><a href="#">contact@saveurs-ebene.ci</a></li>
+            <li><a href="#">Cocody Angré, Abidjan</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Saveurs d'Ébène. Tous droits réservés. | Conçu avec <i class="bi bi-heart-fill" style="color:var(--or)"></i> à Abidjan
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (local) -->
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
